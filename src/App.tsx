@@ -423,7 +423,7 @@ export default function App() {
               whileTap={{
                 cursor: 'grabbing',
               }}
-              onDragEnd={(e, info) => {
+              onDragEnd={(_, info) => {
 
                 if (info.offset.x < -80) {
                   if (page < photos.length - 1) {
