@@ -108,15 +108,15 @@ export default function App() {
 
   return (
     <div
-      onClick={createSpark}
-      onMouseMove={(e) =>
-        setCursor({
-          x: e.clientX,
-          y: e.clientY,
-        })
-      }
-      className="relative min-h-screen overflow-hidden bg-[#050507] text-white flex items-center justify-center"
-    >
+  onClick={createSpark}
+  onMouseMove={(event) => {
+    setCursor({
+      x: event.clientX,
+      y: event.clientY,
+    })
+  }}
+  className="relative min-h-screen overflow-hidden bg-[#050507] text-white flex items-center justify-center"
+>
 
       {/* MUSIC */}
       <audio
